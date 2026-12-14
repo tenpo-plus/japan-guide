@@ -14,6 +14,27 @@ p,li{font-size:.96rem;color:#3d4655}
 nav a{color:#b23a48;font-weight:800;text-decoration:none;margin-right:16px}
 .spot{background:#fff;border:1px solid #e5e0d5;border-radius:12px;padding:14px 18px;margin:8px 0}
 footer{margin-top:30px;text-align:center;color:#8a8578;font-size:.75rem;letter-spacing:.25em}
-</style></head><body><main>
+</style><style>
+.hero{background-size:200% 200%!important;animation:heroShift 10s ease infinite}
+@keyframes heroShift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.card{transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 14px 28px rgba(0,0,0,.18)}
+.spot{transition:transform .2s ease,box-shadow .2s ease}
+.spot:hover{transform:translateX(6px);box-shadow:0 6px 16px rgba(0,0,0,.08)}
+.fade{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.fade.in{opacity:1;transform:none}
+.hero h1{animation:floaty 3.5s ease-in-out infinite;display:inline-block}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.fade{opacity:1;transform:none}}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var els=document.querySelectorAll('.card,.spot,h2');
+  els.forEach(function(e){e.classList.add('fade')});
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12});
+  els.forEach(function(e){io.observe(e)});
+});
+</script>
+</head><body><main>
 <nav><a href="index.html">🇯🇵 Japan Guide</a></nav>
 <div class="hero" style="background:linear-gradient(135deg,#ff8fa3,#ffb3c1)"><h1>🌸 Best Time to Visit Japan</h1><p>Cherry blossoms, festivals, autumn leaves and snow: pick your season.</p></div><div class="spot"><b>Spring (Mar–May)</b><br>Cherry blossoms late Mar–early Apr. Mild weather, peak crowds. Book early.</div><div class="spot"><b>Summer (Jun–Aug)</b><br>Festivals and fireworks, but hot and humid. Okinawa and Hokkaido are at their best.</div><div class="spot"><b>Autumn (Sep–Nov)</b><br>Autumn leaves in November, comfortable temperatures, great food season.</div><div class="spot"><b>Winter (Dec–Feb)</b><br>Snow in Hokkaido and the Alps, onsen season, illuminations in cities.</div><div class="spot"><b>Rainy season (Jun–Jul)</b><br>Humid with frequent rain; hydrangeas bloom and crowds thin out.</div><div class="spot"><b>Golden Week (late Apr–early May)</b><br>National holidays: trains and hotels fill up. Avoid if possible.</div><p><a href="index.html">← All destinations</a></p><footer>DISCOVER JAPAN</footer></main></body></html>
