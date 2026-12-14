@@ -1,0 +1,415 @@
+[
+ [
+  "Ginzan Onsen",
+  "Yamagata",
+  "Onsen",
+  "Gas-lit hot spring street along a river, magical in snow.",
+  "Winter"
+ ],
+ [
+  "Zao Snow Monsters",
+  "Yamagata",
+  "Nature",
+  "Trees frozen into monster shapes on Mt. Zao.",
+  "Jan-Feb"
+ ],
+ [
+  "Oirase Gorge",
+  "Aomori",
+  "Nature",
+  "Mossy stream and waterfalls in deep forest.",
+  "May-Oct"
+ ],
+ [
+  "Hirosaki Castle",
+  "Aomori",
+  "Castle",
+  "Castle surrounded by 2,600 cherry trees.",
+  "Late Apr"
+ ],
+ [
+  "Nyuto Onsen",
+  "Akita",
+  "Onsen",
+  "Rustic milky-white hot springs in the mountains.",
+  "Year-round"
+ ],
+ [
+  "Kakunodate",
+  "Akita",
+  "Town",
+  "Samurai district with weeping cherry trees.",
+  "Late Apr"
+ ],
+ [
+  "Matsushima Bay",
+  "Miyagi",
+  "Nature",
+  "260 pine-covered islands, one of Japan's three scenic views.",
+  "Year-round"
+ ],
+ [
+  "Yamadera Temple",
+  "Yamagata",
+  "Temple",
+  "Mountain temple with 1,000 stone steps and valley views.",
+  "May-Nov"
+ ],
+ [
+  "Aizu Wakamatsu",
+  "Fukushima",
+  "Castle",
+  "Tsuruga Castle and samurai history.",
+  "Apr, Oct"
+ ],
+ [
+  "Ouchi-juku",
+  "Fukushima",
+  "Town",
+  "Thatched-roof post town in the mountains.",
+  "Year-round"
+ ],
+ [
+  "Nikko Toshogu",
+  "Tochigi",
+  "Shrine",
+  "Ornate mausoleum in cedar forest, UNESCO site.",
+  "Oct-Nov"
+ ],
+ [
+  "Kegon Falls",
+  "Tochigi",
+  "Nature",
+  "One of Japan's most famous waterfalls.",
+  "Oct"
+ ],
+ [
+  "Kusatsu Onsen",
+  "Gunma",
+  "Onsen",
+  "Famous hot spring town with steaming Yubatake field.",
+  "Year-round"
+ ],
+ [
+  "Shibu Onsen",
+  "Nagano",
+  "Onsen",
+  "Nine public baths in a retro hot spring town; snow monkeys nearby.",
+  "Winter"
+ ],
+ [
+  "Kamikochi",
+  "Nagano",
+  "Nature",
+  "Alpine valley with crystal river and peaks.",
+  "Apr-Nov"
+ ],
+ [
+  "Matsumoto Castle",
+  "Nagano",
+  "Castle",
+  "Original black castle with Alps backdrop.",
+  "Apr, Oct"
+ ],
+ [
+  "Narai-juku",
+  "Nagano",
+  "Town",
+  "Best-preserved Nakasendo post town.",
+  "Year-round"
+ ],
+ [
+  "Hoshitoge Rice Terraces",
+  "Niigata",
+  "Nature",
+  "Water-mirror terraces at sunrise.",
+  "May, Oct"
+ ],
+ [
+  "Sado Island",
+  "Niigata",
+  "Island",
+  "Gold mine, taiko drumming and tub boats.",
+  "May-Oct"
+ ],
+ [
+  "Kawagoe",
+  "Saitama",
+  "Town",
+  "Edo warehouse streets near Tokyo.",
+  "Year-round"
+ ],
+ [
+  "Chichibu",
+  "Saitama",
+  "Nature",
+  "Shrines, shibazakura fields and mountain views.",
+  "Apr-May"
+ ],
+ [
+  "Sawara",
+  "Chiba",
+  "Town",
+  "Canal town with Edo merchant houses.",
+  "Year-round"
+ ],
+ [
+  "Kamakura Great Buddha",
+  "Kanagawa",
+  "Temple",
+  "13m bronze Buddha in the open air.",
+  "Year-round"
+ ],
+ [
+  "Enoshima",
+  "Kanagawa",
+  "Island",
+  "Shrine island with Mt. Fuji views.",
+  "Year-round"
+ ],
+ [
+  "Izu Shimoda",
+  "Shizuoka",
+  "Beach",
+  "White sand beaches and Perry history.",
+  "Summer"
+ ],
+ [
+  "Shirakawa-go",
+  "Gifu",
+  "Town",
+  "UNESCO thatched-roof farmhouse village.",
+  "Winter"
+ ],
+ [
+  "Gujo Hachiman",
+  "Gifu",
+  "Town",
+  "Water town with canals and summer dance festival.",
+  "Summer"
+ ],
+ [
+  "Inuyama Castle",
+  "Aichi",
+  "Castle",
+  "One of Japan's oldest original castles.",
+  "Apr"
+ ],
+ [
+  "Ise Jingu",
+  "Mie",
+  "Shrine",
+  "Japan's most sacred Shinto shrine.",
+  "Year-round"
+ ],
+ [
+  "Kumano Kodo",
+  "Wakayama",
+  "Nature",
+  "Ancient pilgrimage trails, UNESCO site.",
+  "Mar-May, Oct-Nov"
+ ],
+ [
+  "Nachi Falls",
+  "Wakayama",
+  "Nature",
+  "133m waterfall beside a vermilion pagoda.",
+  "Year-round"
+ ],
+ [
+  "Koyasan Okunoin",
+  "Wakayama",
+  "Temple",
+  "Vast cemetery under giant cedars, lantern-lit.",
+  "Year-round"
+ ],
+ [
+  "Ine Boathouses",
+  "Kyoto",
+  "Town",
+  "Fishing village where houses sit on the bay.",
+  "Year-round"
+ ],
+ [
+  "Amanohashidate",
+  "Kyoto",
+  "Nature",
+  "Pine sandbar, one of Japan's three scenic views.",
+  "Year-round"
+ ],
+ [
+  "Ohara Sanzen-in",
+  "Kyoto",
+  "Temple",
+  "Moss gardens in the mountains north of Kyoto.",
+  "Nov"
+ ],
+ [
+  "Uji",
+  "Kyoto",
+  "Town",
+  "Matcha capital and Byodo-in Phoenix Hall.",
+  "Year-round"
+ ],
+ [
+  "Himeji Castle",
+  "Hyogo",
+  "Castle",
+  "Japan's finest original castle, the White Heron.",
+  "Apr"
+ ],
+ [
+  "Arima Onsen",
+  "Hyogo",
+  "Onsen",
+  "Ancient hot spring town near Kobe.",
+  "Year-round"
+ ],
+ [
+  "Tottori Sand Dunes",
+  "Tottori",
+  "Nature",
+  "Japan's only large sand dunes by the sea.",
+  "Year-round"
+ ],
+ [
+  "Izumo Taisha",
+  "Shimane",
+  "Shrine",
+  "Grand shrine of relationships and gods.",
+  "Oct-Nov"
+ ],
+ [
+  "Kurashiki Bikan",
+  "Okayama",
+  "Town",
+  "White-walled canal district.",
+  "Year-round"
+ ],
+ [
+  "Naoshima",
+  "Kagawa",
+  "Island",
+  "Art island in the Seto Inland Sea.",
+  "Year-round"
+ ],
+ [
+  "Iya Valley",
+  "Tokushima",
+  "Nature",
+  "Vine bridges over a deep mountain gorge.",
+  "Oct-Nov"
+ ],
+ [
+  "Dogo Onsen",
+  "Ehime",
+  "Onsen",
+  "3,000-year-old bathhouse, Spirited Away model.",
+  "Year-round"
+ ],
+ [
+  "Shimanami Kaido",
+  "Ehime",
+  "Nature",
+  "Cycling route across island bridges.",
+  "Mar-Nov"
+ ],
+ [
+  "Yakushima",
+  "Kagoshima",
+  "Island",
+  "Ancient cedar forests, UNESCO, Princess Mononoke inspiration.",
+  "Mar-Nov"
+ ],
+ [
+  "Takachiho Gorge",
+  "Miyazaki",
+  "Nature",
+  "Basalt gorge with boat rides under a waterfall.",
+  "May-Oct"
+ ],
+ [
+  "Kurokawa Onsen",
+  "Kumamoto",
+  "Onsen",
+  "Riverside open-air baths in a quiet valley.",
+  "Year-round"
+ ],
+ [
+  "Yufuin",
+  "Oita",
+  "Onsen",
+  "Art and hot springs under Mt. Yufu.",
+  "Year-round"
+ ],
+ [
+  "Beppu Hells",
+  "Oita",
+  "Onsen",
+  "Colorful steaming hot spring ponds.",
+  "Year-round"
+ ],
+ [
+  "Nagasaki Glover Garden",
+  "Nagasaki",
+  "Town",
+  "Foreign residences with harbor views.",
+  "Year-round"
+ ],
+ [
+  "Gunkanjima",
+  "Nagasaki",
+  "Island",
+  "Abandoned battleship island, UNESCO site.",
+  "Year-round"
+ ],
+ [
+  "Aoshima",
+  "Miyazaki",
+  "Island",
+  "Shrine island with devil's washboard rocks.",
+  "Year-round"
+ ],
+ [
+  "Kerama Islands",
+  "Okinawa",
+  "Island",
+  "Crystal-clear snorkeling near Naha.",
+  "Apr-Oct"
+ ],
+ [
+  "Taketomi Island",
+  "Okinawa",
+  "Island",
+  "Red-tile Ryukyu village and star sand beach.",
+  "Year-round"
+ ],
+ [
+  "Furano Lavender",
+  "Hokkaido",
+  "Nature",
+  "Purple lavender fields in summer.",
+  "Jul"
+ ],
+ [
+  "Shiretoko",
+  "Hokkaido",
+  "Nature",
+  "Wild peninsula, UNESCO, bears and drift ice.",
+  "Feb, Jun-Sep"
+ ],
+ [
+  "Otaru Canal",
+  "Hokkaido",
+  "Town",
+  "Historic canal and glass workshops.",
+  "Winter"
+ ],
+ [
+  "Noboribetsu Onsen",
+  "Hokkaido",
+  "Onsen",
+  "Hell Valley and milky hot springs.",
+  "Year-round"
+ ]
+]
