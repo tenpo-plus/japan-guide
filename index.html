@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded',function(){
 @keyframes introFade{to{opacity:0;visibility:hidden}}
 @media(prefers-reduced-motion:reduce){#samuraiIntro{display:none}}
 </style>
-<div id="samuraiIntro" onclick="this.style.display='none'"><div class="sun"></div><div class="samurai">⚔️</div><h1>DISCOVER JAPAN</h1><p>Hidden gems · Local towns · Real Japan</p></div>
+<div id="samuraiIntro" onclick="this.style.display='none'"><img src="img/samurai.jpg" alt="Samurai" style="width:min(72vw,340px);border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.6);animation:samuraiIn 1s cubic-bezier(.2,1.4,.4,1) .2s both"><h1>DISCOVER JAPAN</h1><p>Hidden gems · Local towns · Real Japan</p></div>
 <script>setTimeout(function(){var e=document.getElementById('samuraiIntro');if(e)e.style.display='none'},3600)</script>
 <main>
 <style>
