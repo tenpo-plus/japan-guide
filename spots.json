@@ -1104,5 +1104,397 @@
   "Nature",
   "One of Japan's three great waterfalls, frozen in winter.",
   "Year-round"
+ ],
+ [
+  "Senso-ji at Dawn",
+  "Tokyo",
+  "Temple",
+  "Asakusa's great temple before crowds arrive.",
+  "Year-round"
+ ],
+ [
+  "Nezu Shrine",
+  "Tokyo",
+  "Shrine",
+  "Azalea garden and vermilion tunnel in Yanaka.",
+  "Apr-May"
+ ],
+ [
+  "Shibuya Sky Sunset",
+  "Tokyo",
+  "Nature",
+  "Rooftop view over the scramble crossing.",
+  "Year-round"
+ ],
+ [
+  "Toyosu Market",
+  "Tokyo",
+  "Town",
+  "Tuna auctions and sushi breakfasts.",
+  "Year-round"
+ ],
+ [
+  "Jindaiji Temple",
+  "Tokyo",
+  "Temple",
+  "Tokyo's second-oldest temple and soba street.",
+  "Year-round"
+ ],
+ [
+  "Enoshima Island",
+  "Kanagawa",
+  "Island",
+  "Shrine island with Mt. Fuji views.",
+  "Year-round"
+ ],
+ [
+  "Yokohama Chinatown",
+  "Kanagawa",
+  "Town",
+  "Japan's largest Chinatown, 600 shops.",
+  "Year-round"
+ ],
+ [
+  "Ikaho Onsen",
+  "Gunma",
+  "Onsen",
+  "365 stone steps lined with inns.",
+  "Year-round"
+ ],
+ [
+  "Sawara Canal",
+  "Chiba",
+  "Town",
+  "Edo merchant town, boat rides on the canal.",
+  "Year-round"
+ ],
+ [
+  "Narita Omotesando",
+  "Chiba",
+  "Town",
+  "Eel restaurants on the temple approach.",
+  "Year-round"
+ ],
+ [
+  "Lake Kawaguchi",
+  "Yamanashi",
+  "Nature",
+  "Best Mt. Fuji reflection views.",
+  "Year-round"
+ ],
+ [
+  "Oshino Hakkai",
+  "Yamanashi",
+  "Nature",
+  "Eight spring ponds from Mt. Fuji snowmelt.",
+  "Year-round"
+ ],
+ [
+  "Obuse",
+  "Nagano",
+  "Town",
+  "Chestnut town where Hokusai painted.",
+  "Year-round"
+ ],
+ [
+  "Snow Monkey Park",
+  "Nagano",
+  "Nature",
+  "Wild monkeys bathing in hot springs.",
+  "Winter"
+ ],
+ [
+  "Takayama Old Town",
+  "Gifu",
+  "Town",
+  "Edo merchant streets and morning markets.",
+  "Year-round"
+ ],
+ [
+  "Shizuoka Sengen Shrine",
+  "Shizuoka",
+  "Shrine",
+  "Colorful shrine complex in the city.",
+  "Year-round"
+ ],
+ [
+  "Miho no Matsubara",
+  "Shizuoka",
+  "Nature",
+  "Pine grove with Mt. Fuji across the bay.",
+  "Year-round"
+ ],
+ [
+  "Nagoya Castle",
+  "Aichi",
+  "Castle",
+  "Golden shachihoko on the roof.",
+  "Apr"
+ ],
+ [
+  "Ise Grand Shrine",
+  "Mie",
+  "Shrine",
+  "Japan's most sacred Shinto shrine.",
+  "Year-round"
+ ],
+ [
+  "Ago Bay",
+  "Mie",
+  "Nature",
+  "Pearl raft bay with island views.",
+  "Year-round"
+ ],
+ [
+  "Lake Biwa",
+  "Shiga",
+  "Nature",
+  "Japan's largest lake, floating torii at Shirahige.",
+  "Year-round"
+ ],
+ [
+  "Fushimi Inari at Dawn",
+  "Kyoto",
+  "Shrine",
+  "10,000 vermilion gates without crowds.",
+  "Year-round"
+ ],
+ [
+  "Arashiyama Bamboo Grove",
+  "Kyoto",
+  "Nature",
+  "Towering bamboo path and river views.",
+  "Year-round"
+ ],
+ [
+  "Kurama to Kibune Hike",
+  "Kyoto",
+  "Nature",
+  "Mountain temple hike north of Kyoto.",
+  "Nov"
+ ],
+ [
+  "Osaka Castle Park",
+  "Osaka",
+  "Castle",
+  "Castle surrounded by 3,000 cherry trees.",
+  "Apr"
+ ],
+ [
+  "Shinsekai",
+  "Osaka",
+  "Town",
+  "Retro district under Tsutenkaku tower.",
+  "Year-round"
+ ],
+ [
+  "Sumiyoshi Taisha",
+  "Osaka",
+  "Shrine",
+  "Ancient shrine with arched bridge.",
+  "Year-round"
+ ],
+ [
+  "Todai-ji Great Buddha",
+  "Nara",
+  "Temple",
+  "World's largest bronze Buddha in wooden hall.",
+  "Year-round"
+ ],
+ [
+  "Kasuga Taisha Lanterns",
+  "Nara",
+  "Shrine",
+  "3,000 stone and bronze lanterns in forest.",
+  "Year-round"
+ ],
+ [
+  "Koyasan Temples",
+  "Wakayama",
+  "Temple",
+  "Mountain temple town, shukubo lodging.",
+  "Year-round"
+ ],
+ [
+  "Shirahama Beach",
+  "Wakayama",
+  "Nature",
+  "White sand beach and coastal cliffs.",
+  "Summer"
+ ],
+ [
+  "Miyajima Itsukushima",
+  "Hiroshima",
+  "Shrine",
+  "Floating torii gate in the sea.",
+  "Year-round"
+ ],
+ [
+  "Hiroshima Peace Park",
+  "Hiroshima",
+  "Town",
+  "Memorial park and museum.",
+  "Year-round"
+ ],
+ [
+  "Kintaikyo Bridge",
+  "Yamaguchi",
+  "Nature",
+  "Five wooden arches over the river.",
+  "Apr"
+ ],
+ [
+  "Ritsurin Garden",
+  "Kagawa",
+  "Nature",
+  "Edo daimyo garden in Takamatsu.",
+  "Year-round"
+ ],
+ [
+  "Naoshima Art Island",
+  "Kagawa",
+  "Island",
+  "Contemporary art museums and pumpkin sculptures.",
+  "Year-round"
+ ],
+ [
+  "Kochi Castle",
+  "Kochi",
+  "Castle",
+  "Original castle and Sunday market.",
+  "Year-round"
+ ],
+ [
+  "Dazaifu Tenmangu",
+  "Fukuoka",
+  "Shrine",
+  "Scholar god shrine and umegae mochi.",
+  "Feb"
+ ],
+ [
+  "Yanagawa Canals",
+  "Fukuoka",
+  "Town",
+  "Donko boat rides through canal town.",
+  "Year-round"
+ ],
+ [
+  "Takeo Onsen",
+  "Saga",
+  "Onsen",
+  "Vermilion gate and library in hot spring town.",
+  "Year-round"
+ ],
+ [
+  "Nagasaki Peace Park",
+  "Nagasaki",
+  "Town",
+  "Memorial and Dutch Slope streets.",
+  "Year-round"
+ ],
+ [
+  "Kumamoto Castle",
+  "Kumamoto",
+  "Castle",
+  "Massive black castle, restored after earthquake.",
+  "Apr"
+ ],
+ [
+  "Mount Aso",
+  "Kumamoto",
+  "Nature",
+  "Active volcano with vast caldera grasslands.",
+  "Year-round"
+ ],
+ [
+  "Aoshima Island",
+  "Miyazaki",
+  "Island",
+  "Shrine island with devil's washboard rocks.",
+  "Year-round"
+ ],
+ [
+  "Sakurajima",
+  "Kagoshima",
+  "Nature",
+  "Active volcano across the bay from the city.",
+  "Year-round"
+ ],
+ [
+  "Yakushima Forest",
+  "Kagoshima",
+  "Nature",
+  "Ancient cedar forest, Princess Mononoke model.",
+  "Year-round"
+ ],
+ [
+  "Shuri Castle",
+  "Okinawa",
+  "Castle",
+  "Ryukyu kingdom palace in Naha.",
+  "Year-round"
+ ],
+ [
+  "Sapporo Odori Park",
+  "Hokkaido",
+  "Town",
+  "Festival park through city center.",
+  "Feb, Summer"
+ ],
+ [
+  "Shiretoko Peninsula",
+  "Hokkaido",
+  "Nature",
+  "Wild UNESCO peninsula, drift ice in winter.",
+  "Winter"
+ ],
+ [
+  "Hirosaki Castle Park",
+  "Aomori",
+  "Castle",
+  "2,600 cherry trees around castle moat.",
+  "Late Apr"
+ ],
+ [
+  "Tsuruga Castle",
+  "Fukushima",
+  "Castle",
+  "Red-tiled samurai castle in Aizu.",
+  "Apr"
+ ],
+ [
+  "Lake Chuzenji",
+  "Tochigi",
+  "Nature",
+  "Mountain lake and Kegon Falls in Nikko.",
+  "Oct"
+ ],
+ [
+  "Hitachi Seaside Nemophila",
+  "Ibaraki",
+  "Nature",
+  "Blue flower hills meeting the sky.",
+  "Late Apr"
+ ],
+ [
+  "Kairakuen Garden",
+  "Ibaraki",
+  "Nature",
+  "Plum garden, one of three great gardens.",
+  "Feb-Mar"
+ ],
+ [
+  "Nagatoro River Boating",
+  "Saitama",
+  "Nature",
+  "Wooden boat through rock formations.",
+  "Year-round"
+ ],
+ [
+  "Chichibu Night Festival",
+  "Saitama",
+  "Town",
+  "Float festival with fireworks, Dec 2-3.",
+  "Dec"
  ]
 ]
